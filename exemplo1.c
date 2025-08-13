@@ -5,7 +5,7 @@
 
 int main() {
     // 
-    printf("Mackenzie - FCI\n");
+    printf("Mackenzie - FCI 1970\n");
     printf("Ciência da Computação\n ");
     printf("Algoritmos e Programação II\n");
 
